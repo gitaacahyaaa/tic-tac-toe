@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic Tac Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Tic Tac Toe</h1>
+
+    <div class="modes">
+      <button id="modePvp" class="mode active">2 Pemain</button>
+      <button id="modeCpu" class="mode">Lawan Komputer</button>
+    </div>
+
+    <div class="score">
+      <div>X <strong id="scoreX">0</strong></div>
+      <div>Seri <strong id="scoreD">0</strong></div>
+      <div>O <strong id="scoreO">0</strong></div>
+    </div>
+
+    <p id="status" class="status">Giliran X</p>
+
+    <div id="board" class="board"></div>
+
+    <div class="actions">
+      <button id="undoBtn">Undo</button>
+      <button id="resetBtn">Main Lagi</button>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

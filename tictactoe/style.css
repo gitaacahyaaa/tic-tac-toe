@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #f4f1fa;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  color: #000000;
+}
+
+.app {
+  width: min(92vw, 380px);
+  text-align: center;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #000000;
+  margin-bottom: 16px;
+}
+
+.modes {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.mode {
+  flex: 1;
+  padding: 10px;
+  border: 2px solid #000000;
+  background: #fff;
+  color: #000000;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.mode.active {
+  background: #000000;
+  color: #fff;
+}
+
+.score {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 12px;
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px;
+}
+
+.score strong {
+  display: block;
+  font-size: 1.4rem;
+}
+
+.status {
+  margin-bottom: 12px;
+  font-weight: 600;
+  min-height: 1.5em;
+}
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.cell {
+  aspect-ratio: 1;
+  background: #fff;
+  border: none;
+  border-radius: 12px;
+  font-size: 2.8rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 2px 0 #d9d2ee;
+  transition: transform .1s;
+}
+
+.cell:hover:not(:disabled) {
+  transform: scale(1.04);
+}
+
+.cell.x {
+  color: #98d7e2;
+}
+
+.cell.o {
+  color: #e8638b;
+}
+
+.cell.win {
+  background: #ffe8a3;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.actions button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #2b2640;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.actions button:disabled {
+  opacity: .4;
+  cursor: not-allowed;
+}
